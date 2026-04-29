@@ -1,5 +1,9 @@
-import Image from "next/image";
+import ReactKakaoMap from "../components/kakao/ReactKakaoMap";
 
 export default function Home() {
-  return <div></div>;
+  return (
+    <div>
+      <ReactKakaoMap />
+    </div>
+  );
 }
